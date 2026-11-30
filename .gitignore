@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# flutter / dart
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/android/local.properties
+frontend/android/.gradle/
+frontend/android/app/release/
+*.iml
+.idea/
+
+# editors / local tooling
+.vscode/
+.claude/settings.local.json
+.DS_Store
